@@ -10,9 +10,9 @@
           "password": "Password"
         }
       }
+    },
+    "error": {
+      "invalid_host": "Enter a valid IP address."
     }
-  },
-  "error": {
-    "invalid_host": "Enter a valid IP address."
   }
 }
