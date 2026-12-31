@@ -22,13 +22,21 @@ Custom Home Assistant integration to switch the LED indicators on a **DIGI PE530
 ## Installation with HACS
 
 1. Open **HACS** in Home Assistant.
+2. Search for **DIGI Router LEDs** in the HACS Marketplace (in older versions of HACS, search for it in HACS) and download it.
+3. Restart Home Assistant.
+4. Go to **Settings → Devices & services → Add integration**.
+5. Search for **DIGI Router LEDs** and enter the router IP, username and password.
+
+### Custom repository
+
+Alternatively, add the repository manually:
+
+1. Open **HACS** in Home Assistant.
 2. Open the three-dot menu and choose **Custom repositories**.
 3. Add `https://github.com/xabiraindj/ha-digi-router-led`.
 4. Select **Integration** as the category and add the repository.
 5. Find **DIGI Router LEDs** in HACS and install it.
 6. Restart Home Assistant.
-7. Go to **Settings → Devices & services → Add integration**.
-8. Search for **DIGI Router LEDs** and enter the router IP, username and password.
 
 ## Manual installation
 
